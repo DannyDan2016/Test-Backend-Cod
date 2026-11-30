@@ -8,5 +8,5 @@ allure-pytest-bdd==2.16.2
 # Contratos de las respuestas (JSON Schema draft 2020-12)
 jsonschema==4.26.0
 # Datos de prueba y valores esperados por ambiente
-PyYAML==6.0.3
+PyYAML==6.0.4
 python-dotenv==1.2.3
