@@ -29,3 +29,7 @@ updates:
       day: monday
     commit-message:
       prefix: build(docker)
+    ignore:
+      # Python se queda en 3.12: va alineado con .python-version, ruff.toml y el README.
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
