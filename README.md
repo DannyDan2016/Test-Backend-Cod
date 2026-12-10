@@ -24,13 +24,13 @@ Es una muestra curada: 17 escenarios (22 casos con los ejemplos de los esquemas)
 | Pieza | Versión | Uso |
 |---|---|---|
 | Python | 3.12 | Lenguaje |
-| pytest | 9.1.1 | Runner |
+| pytest | 9.2.0 | Runner |
 | pytest-bdd | 9.0.0 | Gherkin en español (`# language: es`) |
 | requests | 2.34.2 | Cliente HTTP |
 | jsonschema | 4.26.0 | Contratos |
-| PyYAML | 6.0.3 | Datos y esperados por ambiente |
+| PyYAML | 6.0.4 | Datos y esperados por ambiente |
 | allure-pytest-bdd | 2.16.2 | Resultados para Allure 3 |
-| ruff | 0.16.9 | Lint y formato |
+| ruff | 0.17.6 | Lint y formato |
 | Docker / Compose | python:3.12-slim, node:24-slim | Ejecución reproducible y generación del reporte |
 
 ## Arquitectura
